@@ -1,0 +1,396 @@
+{
+  "@@locale": "en",
+  "appTitle": "Asset Library",
+  "@appTitle": {},
+  "appName": "AssetVault",
+  "@appName": {},
+  "appVersion": "Version {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "titleBarMenu": "Menu",
+  "titleBarMinimize": "Minimize",
+  "titleBarMaximize": "Maximize",
+  "titleBarRestore": "Restore down",
+  "titleBarClose": "Close",
+
+  "commonCancel": "Cancel",
+  "commonConfirm": "OK",
+  "commonSave": "Save",
+  "commonDelete": "Delete",
+  "commonRemove": "Remove",
+  "commonRename": "Rename",
+  "commonMove": "Move",
+  "commonClose": "Close",
+  "commonRetry": "Retry",
+  "commonOpen": "Open",
+  "commonLocate": "Show in File Explorer",
+  "commonApply": "Apply",
+  "commonReset": "Reset",
+  "commonNone": "None",
+  "commonUnknown": "Unknown",
+  "commonAll": "All",
+  "commonSearch": "Search",
+  "commonLoading": "Loading…",
+  "commonEmpty": "Nothing here",
+  "commonSelectedCount": "{count} selected",
+  "@commonSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonMoreActions": "More actions",
+  "commonExpand": "Expand",
+  "commonCollapse": "Collapse",
+
+  "trayShow": "Show",
+  "trayExit": "Exit",
+
+  "sidebarSmartViews": "Smart views",
+  "sidebarProjects": "Projects",
+  "sidebarTrash": "Trash",
+  "smartViewAll": "All assets",
+  "smartViewUncategorized": "Uncategorized",
+  "smartViewRecent": "Recently added",
+  "smartViewFavorites": "Favorite projects",
+  "smartViewTrash": "Trash",
+  "sidebarNewProject": "New project",
+  "sidebarNewSubProject": "New subproject",
+  "sidebarToggleFavorite": "Favorite",
+  "sidebarTogglePin": "Pin",
+  "sidebarBindFolder": "Bind folder",
+  "sidebarUnbindFolder": "Unbind folder",
+  "sidebarScanFolder": "Scan folder",
+  "sidebarEmptyProjects": "No projects yet",
+  "sidebarEmptyProjectsHint": "Create a project to start organizing",
+
+  "projectName": "Name",
+  "projectNameHint": "Enter a project name",
+  "projectDescription": "Description",
+  "projectDescriptionHint": "Optional description",
+  "projectFolder": "Project folder",
+  "projectFolderNone": "Not bound",
+  "projectAssetCount": "{count} assets",
+  "@projectAssetCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectNameRequired": "Name cannot be empty",
+  "projectNameTooLong": "Name cannot exceed {max} characters",
+  "@projectNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "projectMoveTitle": "Move project",
+  "projectMoveTarget": "Destination",
+  "projectMoveRoot": "Root",
+  "projectMoveSelfError": "Cannot move into itself or one of its descendants",
+  "projectDeleteTitle": "Move to trash",
+  "projectDeleteMessage": "“{name}” and all of its subprojects and assets will be moved to the trash. You can restore them later.",
+  "@projectDeleteMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "projectDepthWarning": "Nesting exceeds {depth} levels; keeping it within {depth} is recommended",
+  "@projectDepthWarning": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+
+  "assetTypeVideo": "Video",
+  "assetTypeImage": "Image",
+  "assetTypeAudio": "Audio",
+  "assetTypeDocument": "Document",
+  "assetTypeOther": "Other",
+  "assetRoleMaterial": "Material",
+  "assetRoleOutput": "Output",
+  "assetRoleReference": "Reference",
+  "assetRoleUncategorized": "Uncategorized",
+
+  "assetFieldOriginalName": "Original file name",
+  "assetFieldAlias": "Alias",
+  "assetFieldAliasHint": "Give this asset a memorable name",
+  "assetFieldNote": "Note",
+  "assetFieldNoteHint": "Additional notes",
+  "assetFieldTags": "Tags",
+  "assetFieldTagsHint": "Press Enter or use a comma to add",
+  "tagsRemove": "Remove tag {tag}",
+  "@tagsRemove": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "assetFieldSize": "Size",
+  "assetFieldDimensions": "Dimensions",
+  "assetFieldDuration": "Duration",
+  "assetFieldModifiedAt": "Modified",
+  "assetFieldAddedAt": "Added",
+  "assetFieldPath": "Path",
+  "assetFieldProject": "Project",
+  "assetFieldRole": "Role",
+  "assetFieldType": "Type",
+  "assetMissing": "File missing",
+  "assetMissingHint": "The file could not be found on disk. It may have been deleted or moved.",
+  "assetPreviewUnavailable": "Preview unavailable",
+  "assetPreviewVideoFirstFrame": "Video first frame unavailable",
+  "assetSetAsCover": "Set as project cover",
+  "assetMoveToTrash": "Move to trash",
+  "assetRestore": "Restore",
+  "assetDeleteForever": "Remove permanently",
+  "assetDeleteForeverMessage": "The metadata and thumbnail of “{name}” will be permanently removed. The source file is never deleted.",
+  "@assetDeleteForeverMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assetCountLabel": "{count} assets",
+  "@assetCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "toolbarSearchHint": "Search names, aliases, notes or tags",
+  "toolbarFilterType": "Type",
+  "toolbarFilterRole": "Role",
+  "toolbarSort": "Sort",
+  "toolbarViewGrid": "Grid view",
+  "toolbarViewList": "List view",
+  "toolbarImportFiles": "Import files",
+  "toolbarImportFolder": "Import folder",
+  "toolbarClearFilters": "Clear filters",
+  "sortByName": "Name",
+  "sortBySize": "Size",
+  "sortByModifiedAt": "Modified",
+  "sortByAddedAt": "Added",
+  "sortAscending": "Ascending",
+  "sortDescending": "Descending",
+
+  "browserEmptyTitle": "No assets here yet",
+  "browserEmptyHint": "Drop files or folders onto the window, or use the import buttons above.",
+  "browserEmptyAction": "Import files",
+  "browserEmptySearchTitle": "No matching assets",
+  "browserEmptySearchHint": "Try another keyword, or clear the filters.",
+  "browserErrorTitle": "Failed to load",
+  "browserErrorHint": "Something went wrong while reading assets.",
+  "browserDropHint": "Release to import",
+  "browserLoadingMore": "Loading more…",
+
+  "inspectorTitle": "Inspector",
+  "inspectorEmpty": "Select an asset to see its details",
+  "inspectorMultiSelect": "{count} selected",
+  "@inspectorMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inspectorBatchRole": "Change role",
+  "inspectorBatchProject": "Change project",
+  "inspectorBatchTags": "Add tags",
+  "inspectorBatchTrash": "Move to trash",
+
+  "statusScanIdle": "Idle",
+  "statusScanRunning": "Scanning {count} files",
+  "@statusScanRunning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusScanFailed": "Scan failed",
+  "statusLibraryRoot": "Library: {path}",
+  "@statusLibraryRoot": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "statusWatching": "Watching {count} folders",
+  "@statusWatching": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "settingsTheme": "Theme",
+  "settingsThemeSystem": "Follow system",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsDynamicColor": "Dynamic color",
+  "settingsDynamicColorHint": "Follow the Windows accent color; the brand theme is used when it cannot be read.",
+  "settingsUiScale": "Interface scale",
+  "settingsFontScale": "Font scale",
+  "settingsFollowSystemFontScale": "Follow system font size",
+  "settingsFollowSystemFontScaleHint": "When on, the system font size is multiplied in and the total is clamped to 80%–200%.",
+  "settingsDensity": "Content density",
+  "settingsDensityCompact": "Compact",
+  "settingsDensityStandard": "Standard",
+  "settingsDensityRelaxed": "Relaxed",
+  "settingsLanguage": "Language",
+  "settingsLanguageZh": "简体中文",
+  "settingsLanguageEn": "English",
+  "settingsGeneral": "General",
+  "settingsCloseToTray": "Close to tray",
+  "settingsCloseToTrayHint": "Hide to the system tray instead of quitting when the close button is pressed.",
+  "settingsLibrary": "Library",
+  "settingsLibraryRoot": "Library folder",
+  "settingsLibraryRootHint": "Metadata and thumbnails are stored here. Source files are never moved.",
+  "settingsChangeLibraryRoot": "Change…",
+  "settingsOpenLibraryRoot": "Open",
+  "settingsAbout": "About",
+  "settingsScaleValue": "{percent}%",
+  "@settingsScaleValue": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+
+  "toastImportedCount": "Imported {count} files",
+  "@toastImportedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toastImportedSkipped": "Imported {count} files, skipped {skipped} already registered",
+  "@toastImportedSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "toastImportFailed": "Import failed",
+  "toastScanCompleted": "Scan finished, {count} new files",
+  "@toastScanCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toastMovedToTrash": "Moved to trash",
+  "toastRestored": "Restored",
+  "toastRemovedForever": "Removed permanently",
+  "toastUpdated": "Updated",
+  "toastCopiedPath": "Path copied",
+  "toastFolderBound": "Folder bound",
+  "toastFolderUnbound": "Folder unbound",
+  "toastNothingToScan": "No bound folder to scan",
+  "toastAssignFailed": "Assignment failed",
+  "toastNoProjectSelected": "Select a destination project first",
+
+  "importModeTitle": "Import mode",
+  "importModeReference": "Reference in place",
+  "importModeReferenceHint": "Only the file location is recorded. Files are not copied.",
+  "importModeCopy": "Import a copy",
+  "importModeCopyHint": "Files are copied into the library folder and the copies are referenced.",
+
+  "trashTitle": "Trash",
+  "trashEmpty": "The trash is empty",
+  "trashEmptyHint": "Projects and assets you move to the trash appear here.",
+  "trashEmptyAction": "Empty trash",
+  "trashPurgeTitle": "Empty trash",
+  "trashPurgeMessage": "All metadata in the trash will be permanently removed. Source files are never deleted.",
+
+  "fileSizeBytes": "{count} B",
+  "@fileSizeBytes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fileSizeKb": "{count} KB",
+  "@fileSizeKb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeMb": "{count} MB",
+  "@fileSizeMb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeGb": "{count} GB",
+  "@fileSizeGb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "durationSeconds": "{count} s",
+  "@durationSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationMinutesSeconds": "{minutes} min {seconds} s",
+  "@durationMinutesSeconds": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "dimensionsValue": "{width} × {height}",
+  "@dimensionsValue": {
+    "placeholders": {
+      "width": {
+        "type": "int"
+      },
+      "height": {
+        "type": "int"
+      }
+    }
+  }
+}

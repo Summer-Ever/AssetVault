@@ -1,0 +1,396 @@
+{
+  "@@locale": "zh",
+  "appTitle": "资产库",
+  "@appTitle": {},
+  "appName": "AssetVault",
+  "@appName": {},
+  "appVersion": "版本 {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "titleBarMenu": "菜单",
+  "titleBarMinimize": "最小化",
+  "titleBarMaximize": "最大化",
+  "titleBarRestore": "向下还原",
+  "titleBarClose": "关闭",
+
+  "commonCancel": "取消",
+  "commonConfirm": "确定",
+  "commonSave": "保存",
+  "commonDelete": "删除",
+  "commonRemove": "移除",
+  "commonRename": "重命名",
+  "commonMove": "移动",
+  "commonClose": "关闭",
+  "commonRetry": "重试",
+  "commonOpen": "打开",
+  "commonLocate": "在资源管理器中显示",
+  "commonApply": "应用",
+  "commonReset": "重置",
+  "commonNone": "无",
+  "commonUnknown": "未知",
+  "commonAll": "全部",
+  "commonSearch": "搜索",
+  "commonLoading": "正在加载…",
+  "commonEmpty": "暂无内容",
+  "commonSelectedCount": "已选 {count} 项",
+  "@commonSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "commonMoreActions": "更多操作",
+  "commonExpand": "展开",
+  "commonCollapse": "折叠",
+
+  "trayShow": "显示",
+  "trayExit": "退出",
+
+  "sidebarSmartViews": "智能视图",
+  "sidebarProjects": "项目",
+  "sidebarTrash": "回收站",
+  "smartViewAll": "全部资产",
+  "smartViewUncategorized": "未归类",
+  "smartViewRecent": "最近添加",
+  "smartViewFavorites": "收藏项目",
+  "smartViewTrash": "回收站",
+  "sidebarNewProject": "新建项目",
+  "sidebarNewSubProject": "新建子项目",
+  "sidebarToggleFavorite": "收藏",
+  "sidebarTogglePin": "置顶",
+  "sidebarBindFolder": "绑定文件夹",
+  "sidebarUnbindFolder": "解绑文件夹",
+  "sidebarScanFolder": "扫描文件夹",
+  "sidebarEmptyProjects": "还没有项目",
+  "sidebarEmptyProjectsHint": "新建一个项目开始整理素材",
+
+  "projectName": "名称",
+  "projectNameHint": "输入项目名称",
+  "projectDescription": "描述",
+  "projectDescriptionHint": "可选的描述",
+  "projectFolder": "项目文件夹",
+  "projectFolderNone": "未绑定",
+  "projectAssetCount": "{count} 个资产",
+  "@projectAssetCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "projectNameRequired": "名称不能为空",
+  "projectNameTooLong": "名称不能超过 {max} 个字符",
+  "@projectNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "projectMoveTitle": "移动项目",
+  "projectMoveTarget": "目标位置",
+  "projectMoveRoot": "根目录",
+  "projectMoveSelfError": "不能移动到自身或其子项目下",
+  "projectDeleteTitle": "移入回收站",
+  "projectDeleteMessage": "「{name}」及其子项目与资产将移入回收站，可随时还原。",
+  "@projectDeleteMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "projectDepthWarning": "项目层级已超过 {depth} 层，建议保持在 {depth} 层以内",
+  "@projectDepthWarning": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+
+  "assetTypeVideo": "视频",
+  "assetTypeImage": "图片",
+  "assetTypeAudio": "音频",
+  "assetTypeDocument": "文档",
+  "assetTypeOther": "其他",
+  "assetRoleMaterial": "素材",
+  "assetRoleOutput": "产出",
+  "assetRoleReference": "资料",
+  "assetRoleUncategorized": "未归类",
+
+  "assetFieldOriginalName": "原文件名",
+  "assetFieldAlias": "别名",
+  "assetFieldAliasHint": "给这个资产起个好记的名字",
+  "assetFieldNote": "备注",
+  "assetFieldNoteHint": "补充说明",
+  "assetFieldTags": "标签",
+  "assetFieldTagsHint": "输入后按回车或逗号添加",
+  "tagsRemove": "移除标签 {tag}",
+  "@tagsRemove": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "assetFieldSize": "大小",
+  "assetFieldDimensions": "尺寸",
+  "assetFieldDuration": "时长",
+  "assetFieldModifiedAt": "修改时间",
+  "assetFieldAddedAt": "加入时间",
+  "assetFieldPath": "路径",
+  "assetFieldProject": "所属项目",
+  "assetFieldRole": "角色",
+  "assetFieldType": "类型",
+  "assetMissing": "文件丢失",
+  "assetMissingHint": "磁盘上找不到该文件，可能已被删除或移动。",
+  "assetPreviewUnavailable": "无法预览",
+  "assetPreviewVideoFirstFrame": "视频首帧不可用",
+  "assetSetAsCover": "设为项目封面",
+  "assetMoveToTrash": "移入回收站",
+  "assetRestore": "还原",
+  "assetDeleteForever": "彻底移除",
+  "assetDeleteForeverMessage": "将永久移除「{name}」的元数据与缩略图，源文件不会被删除。",
+  "@assetDeleteForeverMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "assetCountLabel": "{count} 项资产",
+  "@assetCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "toolbarSearchHint": "搜索名称、别名、备注或标签",
+  "toolbarFilterType": "类型",
+  "toolbarFilterRole": "角色",
+  "toolbarSort": "排序",
+  "toolbarViewGrid": "卡片视图",
+  "toolbarViewList": "列表视图",
+  "toolbarImportFiles": "导入文件",
+  "toolbarImportFolder": "导入文件夹",
+  "toolbarClearFilters": "清除筛选",
+  "sortByName": "名称",
+  "sortBySize": "大小",
+  "sortByModifiedAt": "修改时间",
+  "sortByAddedAt": "加入时间",
+  "sortAscending": "升序",
+  "sortDescending": "降序",
+
+  "browserEmptyTitle": "这里还没有资产",
+  "browserEmptyHint": "把文件或文件夹拖进窗口，或使用上方的导入按钮。",
+  "browserEmptyAction": "导入文件",
+  "browserEmptySearchTitle": "没有匹配的资产",
+  "browserEmptySearchHint": "换个关键词，或清除筛选条件。",
+  "browserErrorTitle": "加载失败",
+  "browserErrorHint": "读取资产时出现问题。",
+  "browserDropHint": "松开以导入",
+  "browserLoadingMore": "正在加载更多…",
+
+  "inspectorTitle": "检查器",
+  "inspectorEmpty": "选择一个资产查看详情",
+  "inspectorMultiSelect": "已选 {count} 项",
+  "@inspectorMultiSelect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inspectorBatchRole": "批量改角色",
+  "inspectorBatchProject": "批量改归属",
+  "inspectorBatchTags": "批量加标签",
+  "inspectorBatchTrash": "移入回收站",
+
+  "statusScanIdle": "空闲",
+  "statusScanRunning": "扫描中 {count} 个文件",
+  "@statusScanRunning": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statusScanFailed": "扫描失败",
+  "statusLibraryRoot": "库根：{path}",
+  "@statusLibraryRoot": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "statusWatching": "监听 {count} 个文件夹",
+  "@statusWatching": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+
+  "settingsTitle": "设置",
+  "settingsAppearance": "外观",
+  "settingsTheme": "主题",
+  "settingsThemeSystem": "跟随系统",
+  "settingsThemeLight": "浅色",
+  "settingsThemeDark": "深色",
+  "settingsDynamicColor": "动态取色",
+  "settingsDynamicColorHint": "跟随 Windows 个性化强调色；读取失败时使用品牌主题。",
+  "settingsUiScale": "界面缩放",
+  "settingsFontScale": "字体缩放",
+  "settingsFollowSystemFontScale": "跟随系统字号",
+  "settingsFollowSystemFontScaleHint": "开启后与系统字号叠加，总倍率限制在 80%–200%。",
+  "settingsDensity": "内容密度",
+  "settingsDensityCompact": "紧凑",
+  "settingsDensityStandard": "标准",
+  "settingsDensityRelaxed": "宽松",
+  "settingsLanguage": "语言",
+  "settingsLanguageZh": "简体中文",
+  "settingsLanguageEn": "English",
+  "settingsGeneral": "通用",
+  "settingsCloseToTray": "关闭到托盘",
+  "settingsCloseToTrayHint": "点击关闭按钮时隐藏到系统托盘，而不是退出应用。",
+  "settingsLibrary": "素材库",
+  "settingsLibraryRoot": "库根目录",
+  "settingsLibraryRootHint": "元数据与缩略图保存在此目录，源文件不会被移动。",
+  "settingsChangeLibraryRoot": "更改…",
+  "settingsOpenLibraryRoot": "打开",
+  "settingsAbout": "关于",
+  "settingsScaleValue": "{percent}%",
+  "@settingsScaleValue": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+
+  "toastImportedCount": "已导入 {count} 个文件",
+  "@toastImportedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toastImportedSkipped": "已导入 {count} 个文件，跳过 {skipped} 个已登记文件",
+  "@toastImportedSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      }
+    }
+  },
+  "toastImportFailed": "导入失败",
+  "toastScanCompleted": "扫描完成，新增 {count} 个文件",
+  "@toastScanCompleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toastMovedToTrash": "已移入回收站",
+  "toastRestored": "已还原",
+  "toastRemovedForever": "已彻底移除",
+  "toastUpdated": "已更新",
+  "toastCopiedPath": "已复制路径",
+  "toastFolderBound": "已绑定文件夹",
+  "toastFolderUnbound": "已解绑文件夹",
+  "toastNothingToScan": "没有可扫描的绑定文件夹",
+  "toastAssignFailed": "归类失败",
+  "toastNoProjectSelected": "请先选择目标项目",
+
+  "importModeTitle": "导入方式",
+  "importModeReference": "就地引用",
+  "importModeReferenceHint": "只记录文件位置，不复制文件。",
+  "importModeCopy": "导入副本",
+  "importModeCopyHint": "把文件复制到素材库目录后引用副本。",
+
+  "trashTitle": "回收站",
+  "trashEmpty": "回收站是空的",
+  "trashEmptyHint": "被移入回收站的项目和资产会出现在这里。",
+  "trashEmptyAction": "清空回收站",
+  "trashPurgeTitle": "清空回收站",
+  "trashPurgeMessage": "将永久移除回收站中的全部元数据，源文件不会被删除。",
+
+  "fileSizeBytes": "{count} B",
+  "@fileSizeBytes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "fileSizeKb": "{count} KB",
+  "@fileSizeKb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeMb": "{count} MB",
+  "@fileSizeMb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "fileSizeGb": "{count} GB",
+  "@fileSizeGb": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "durationSeconds": "{count} 秒",
+  "@durationSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationMinutesSeconds": "{minutes} 分 {seconds} 秒",
+  "@durationMinutesSeconds": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "dimensionsValue": "{width} × {height}",
+  "@dimensionsValue": {
+    "placeholders": {
+      "width": {
+        "type": "int"
+      },
+      "height": {
+        "type": "int"
+      }
+    }
+  }
+}
